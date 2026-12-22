@@ -2,10 +2,49 @@
 	"id": "ac2d20",
 	"title": "Achtung! Cthulhu 2d20",
 	"description": "An unofficial system for playing Achtung! Cthulhu 2d20 from Modiphius Entertainment Ltd.",
-	"version": "11.9.0",
+	"version": "11.10.0",
 	"compatibility": {
 		"minimum": "14",
 		"verified": "14"
+	},
+	"documentTypes": {
+		"Actor": {
+			"character": {
+				"htmlFields": ["biography"]
+			},
+			"npc": {
+				"htmlFields": ["biography"]
+			},
+			"vehicle": {
+				"htmlFields": ["biography"]
+			}
+		},
+		"Item": {
+			"armor": {
+				"htmlFields": ["description"]
+			},
+			"equipment": {
+				"htmlFields": ["description"]
+			},
+			"skill": {
+				"htmlFields": ["description"]
+			},
+			"skillkit": {
+				"htmlFields": ["description"]
+			},
+			"special_rule": {
+				"htmlFields": ["description"]
+			},
+			"spell": {
+				"htmlFields": ["description"]
+			},
+			"talent": {
+				"htmlFields": ["description"]
+			},
+			"weapon": {
+				"htmlFields": ["description"]
+			}
+		}
 	},
 	"authors": [
 		{

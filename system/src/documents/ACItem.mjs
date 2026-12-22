@@ -42,7 +42,7 @@ export default class ACItem extends Item {
 		// If present, return the actor's roll data.
 		if (!this.actor) return null;
 		const rollData = this.actor.getRollData();
-		rollData.item = foundry.utils.deepClone(this.system);
+		rollData.item = foundry.utils.duplicate(this.system);
 
 		return rollData;
 	}

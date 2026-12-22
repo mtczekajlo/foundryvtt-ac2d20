@@ -1,6 +1,7 @@
 import { AC2D20, SYSTEM_ID, SYSTEM_NAME } from "../config.mjs";
 
 import * as apps from "../apps/_module.mjs";
+import * as data from "../data/_module.mjs";
 import * as documents from "../documents/_module.mjs";
 import * as sheets from "../sheets/_module.mjs";
 import * as dialogs from "../dialogs/_module.mjs";
@@ -59,6 +60,7 @@ export async function initHook() {
 	};
 
 	registerDocumentClasses();
+	registerDocumentDataModels();
 	registerDocumentSheets();
 
 	CONFIG.Dice.terms.s = DieACChallenge;
@@ -83,6 +85,28 @@ function registerDocumentClasses() {
 	CONFIG.Actor.documentClass = documents.ACActor;
 	CONFIG.Item.documentClass = documents.ACItem;
 	CONFIG.Combat.documentClass = documents.Combat2d20;
+}
+
+function registerDocumentDataModels() {
+	// Define the data models for the system's document sub-types. This replaces the deprecated
+	// template.json: the types are declared in system.json and their schemas are defined by the
+	// TypeDataModel classes in src/data/, including the migration of legacy stored data.
+	Object.assign(CONFIG.Actor.dataModels, {
+		character: data.CharacterData,
+		npc: data.NpcData,
+		vehicle: data.VehicleData,
+	});
+
+	Object.assign(CONFIG.Item.dataModels, {
+		armor: data.ArmorData,
+		equipment: data.EquipmentData,
+		skill: data.SkillData,
+		skillkit: data.SkillkitData,
+		special_rule: data.SpecialRuleData,
+		spell: data.SpellData,
+		talent: data.TalentData,
+		weapon: data.WeaponData,
+	});
 }
 
 function registerDocumentSheets() {
