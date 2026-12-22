@@ -3,6 +3,9 @@ name: Create Release
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -37,12 +40,24 @@ jobs:
 
     - run: cd system && zip -r ../ac2d20.zip ./*
 
+    - name: Prepare Release Notes
+      run: |
+        awk -v hdr="## v${systemVersion}" '
+          $0 == hdr {found=1; next}
+          found && (/^## / || /^---$/) {exit}
+          found {print}
+        ' CHANGELOG.md > release-notes.md
+        if [ ! -s release-notes.md ]; then
+          echo "::warning::No CHANGELOG.md section found for v${systemVersion}"
+        fi
+
     - name: Create Version Release
       id: create_version_release
       uses: ncipollo/release-action@v1
       with:
         allowUpdates: false
         artifacts: './system/system.json, ./ac2d20.zip'
+        bodyFile: release-notes.md
         draft: false
         makeLatest: true
         name: release-${{ env.systemVersion }}

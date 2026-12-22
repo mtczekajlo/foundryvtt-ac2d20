@@ -74,7 +74,7 @@ Use `npm run build:watch` while developing — it rebuilds on changes; reload Fo
 2. Commit and push your changes.
 3. On GitHub, open the **Actions** tab, select **Create Release** and **Run workflow** on your branch.
 
-The workflow builds the system, packs the `system/` folder into `ac2d20.zip` and publishes a GitHub release tagged `release-<version>` with `system.json` and `ac2d20.zip` attached — these are exactly the assets served by the manifest URL above.
+The workflow builds the system, packs the `system/` folder into `ac2d20.zip` and publishes a GitHub release tagged `release-<version>` with `system.json` and `ac2d20.zip` attached — these are exactly the assets served by the manifest URL above. The release description is taken from the matching `CHANGELOG.md` section, so keep that entry up to date.
 
 [1]: https://modiphius.net/pages/achtung-cthulhu-2d20
 [2]: https://foundryvtt.com

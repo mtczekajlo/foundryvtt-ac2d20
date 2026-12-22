@@ -1,4 +1,4 @@
-## v11.10.0
+## v12.0.0
 
 ### Chores
 - Migrated `system/template.json` to FoundryVTT v14 System Data Models: document types are now declared in `system.json` and defined by `TypeDataModel` classes in `system/src/data/`, which resolves the "System template.json is deprecated" warning. Legacy world data is migrated by the data models themselves; the superseded migration steps (v240218.1, v240526.1, v240526.2, v240527.1, v240529.1, v240530.1, v240531.1, v250915.1) have been retired, while v240531.2 (localisation of skill names) is retained (*FoundryVTT v14 Compatibility*)
