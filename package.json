@@ -1,5 +1,17 @@
 {
+	"name": "foundryvtt-ac2d20",
+	"version": "12.0.0",
+	"description": "An unofficial system for playing Achtung! Cthulhu 2d20 from Modiphius Entertainment Ltd.",
 	"type": "module",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/mtczekajlo/foundryvtt-ac2d20.git"
+	},
+	"homepage": "https://github.com/mtczekajlo/foundryvtt-ac2d20#readme",
+	"bugs": {
+		"url": "https://github.com/mtczekajlo/foundryvtt-ac2d20/issues"
+	},
+	"license": "MIT",
 	"scripts": {
 		"build:watch": "gulp",
 		"build": "gulp build",
