@@ -2,7 +2,7 @@
 	"id": "ac2d20",
 	"title": "Achtung! Cthulhu 2d20",
 	"description": "An unofficial system for playing Achtung! Cthulhu 2d20 from Modiphius Entertainment Ltd.",
-	"version": "11.10.0",
+	"version": "12.0.0",
 	"compatibility": {
 		"minimum": "14",
 		"verified": "14"
@@ -55,6 +55,10 @@
 		},
 		{
 			"name": "HappySteve",
+			"flags": {}
+		},
+		{
+			"name": "Marcin Czekajło",
 			"flags": {}
 		}
 	],
@@ -171,8 +175,8 @@
 		}
 	},
 	"socket": true,
-	"url": "https://github.com/Muttley/foundryvtt-ac2d20",
-	"manifest": "https://github.com/Muttley/foundryvtt-ac2d20/releases/latest/download/system.json",
-	"download": "https://github.com/Muttley/foundryvtt-ac2d20/releases/latest/download/ac2d20.zip",
+	"url": "https://github.com/mtczekajlo/foundryvtt-ac2d20",
+	"manifest": "https://github.com/mtczekajlo/foundryvtt-ac2d20/releases/latest/download/system.json",
+	"download": "https://github.com/mtczekajlo/foundryvtt-ac2d20/releases/latest/download/ac2d20.zip",
 	"background": "systems/ac2d20/assets/artwork/AchtungCthulhu_WallPaper2023_1920x1080_TheVillageofStSulac.jpg"
 }
